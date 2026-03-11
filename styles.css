@@ -1,0 +1,133 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/* GRID PRINCIPAL */
+
+body{
+display:grid;
+
+grid-template-areas:
+"header header"
+"main aside"
+"importancia aside"
+"footer footer";
+
+grid-template-columns: 3fr 1fr;
+}
+
+
+/* HEADER */
+
+.header{
+grid-area:header;
+background:#1e293b;
+color:white;
+padding:20px;
+position:fixed;
+width:100%;
+top:0;
+}
+
+.header__title{
+text-align:center;
+}
+
+
+/* NAV BEM */
+
+.nav{
+margin-top:10px;
+}
+
+.nav__menu{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+list-style:none;
+}
+
+.nav__link{
+text-decoration:none;
+color:white;
+padding:8px 14px;
+border:2px solid white;
+}
+
+.nav__link:hover{
+background:white;
+color:#1e293b;
+}
+
+
+/* MAIN */
+
+.layout{
+grid-area:main;
+margin-top:120px;
+padding:30px;
+}
+
+
+/* SECCIONES */
+
+.info{
+margin-bottom:30px;
+}
+
+
+/* FLEXBOX */
+
+.info--flex{
+display:flex;
+justify-content:space-between;
+gap:20px;
+}
+
+
+/* CARD */
+
+.card{
+border:1px solid #ccc;
+padding:20px;
+margin-top:15px;
+background:#f9fafb;
+position:relative;
+}
+
+
+/* SIDEBAR */
+
+.sidebar{
+grid-area:aside;
+padding:20px;
+background:#f1f5f9;
+border-left:3px solid #1e293b;
+}
+
+
+/* IMPORTANCIA */
+
+.importancia{
+grid-area:importancia;
+padding:30px;
+background:#e0f2fe;
+}
+
+
+/* FOOTER */
+
+.footer{
+grid-area:footer;
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
